@@ -9,5 +9,16 @@
       "duration_seconds": 21.48,
       "harness_verified": false
     }
+  },
+  {
+    "timestamp": "2026-12-02T04:08:21.670817+00:00",
+    "event": "CICLO_SEMANAL",
+    "details": {
+      "status": "ÉXITO",
+      "candidates_discovered": 14,
+      "episodes_added": 0,
+      "duration_seconds": 21.61,
+      "harness_verified": true
+    }
   }
 ]
